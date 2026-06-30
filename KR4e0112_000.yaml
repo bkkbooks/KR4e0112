@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4e0112/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書集部六
+  hash: sha256:859be96469d41da55102a3ac10450a959c78b164b3aa3213a08844c2a3407181
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4e0112_WYG_000-1a, image: WYG1247/WYG1247-0001a.png}
+body:
+  text: 彭惠安集别集類五明提要臣等謹案彭惠安集十卷附録一卷明彭韶撰韶有政訓已著録韶正色立朝巋然耆舊其文雖沿臺閣之體而醇深雅正具有根柢不同於神瘠而貌腴初名從吾滯稿嘉靖中重刻乃改題此名然據鄭嶽原序已有遺稿散佚之語則似已非其舊本故所收詩僅十餘首如明詩綜載其臨江詞一篇指斥東里慷慨激烈足起頑懦而此集不載又莆風清籟集載其詩十五首亦半從他書録入是掇拾散亡尚多未盡特賴此一編幸不至於全佚是則校刋者之功耳韶之風節雖不藉文章以傳然文章亦足以不朽至其巡視浙江兼理鹽法憐竈户之苦繪八圖上進各系以詩具有元結舂陵行鄭俠流民圖之意又不僅以詞采工拙論矣乾隆四十二年十月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:5477b8354f830687165d078386ce6d8c67e8a28dafac82a36108b3de8b5e41a0
+metadata:
+  title: 彭惠安集
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-25 00:20:22.978422'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR4e0112/KR4e0112_000.txt
+hash: sha256:f17e4d3680a7617d4e79e5dc5992549d08ae6a37027f396c696a07bf0735ea4a
